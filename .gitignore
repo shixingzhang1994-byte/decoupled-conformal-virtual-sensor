@@ -1,0 +1,32 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Raw datasets, caches, and local outputs
+*.csv
+*.parquet
+*.sqlite
+*.db
+*.xlsx
+*.npz
+*.npy
+*.pkl
+*.joblib
+data/
+results/
+outputs/
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
